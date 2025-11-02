@@ -1,0 +1,9 @@
+# Folder Virtual Environment
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Cache Jupyter
+.ipynb_checkpoints
